@@ -1,0 +1,2 @@
+# Kendall-County-Property-Tax-Appeal-Service-for-Kendall-Property-Owners-O-Connor-
+Kendall County homeowners can reduce rising property taxes with help from O’Connor Property Tax Consultants. Their experienced team reviews property assessments, identifies potential overvaluations, and manages the entire appeal process. With a contingency-based fee structure, homeowners pay only when tax savings are successfully achieved.
